@@ -4,7 +4,13 @@ import EditorialMotion from "@/components/editorial-motion";
 import TeaserHero from "@/components/teaser-hero";
 import PortfolioDesktop, { PlayfulShape } from "@/components/portfolio-desktop";
 import { profile } from "@/data/portfolio";
-import s from "./editorial.module.css";
+import type { Metadata } from "next";
+import s from "../editorial.module.css";
+
+export const metadata: Metadata = {
+  title: "v1 — Yainezu editorial (for comparison)",
+  robots: { index: false },
+};
 
 const steps = [
   { name: "Understand", accent: "& discover", text: "Start with the person, the problem, and the questions worth asking. Give the idea a clear direction." },
